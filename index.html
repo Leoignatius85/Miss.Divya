@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Tiny Apology for Miss. Divya ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFF5F7;--rose:#FB7185;--deep:#E11D48;--ink:#1F2937;--gold:#C9A24B;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:radial-gradient(circle at 20% 10%,#ffe4ea,transparent 50%),radial-gradient(circle at 85% 90%,#fff0d9,transparent 50%),var(--bg);font-family:'Quicksand',system-ui,sans-serif;color:var(--ink);overflow-x:hidden;min-height:100vh;display:flex;flex-direction:column;gap:22px;align-items:center;justify-content:center;padding:16px}
+h1,h2,.serif{font-family:'Playfair Display',Georgia,serif}
+.fl{position:fixed;bottom:-40px;pointer-events:none;opacity:.5;animation:rise linear infinite;z-index:0}
+@keyframes rise{to{transform:translateY(-115vh) rotate(40deg);opacity:0}}
+.card{position:relative;z-index:2;width:100%;max-width:440px;background:rgba(255,255,255,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1.5px solid #fecdd3;border-radius:28px;padding:26px 22px 28px;text-align:center;box-shadow:0 20px 60px -15px rgba(225,29,72,.25);animation:pop .7s cubic-bezier(.34,1.56,.64,1)}
+@keyframes pop{from{transform:scale(.8) translateY(20px);opacity:0}}
+.card h1{font-size:1.65rem;margin:8px 0 6px;line-height:1.25}
+.card p.sub{margin:0 0 20px;font-size:1rem;opacity:.8;font-style:italic}
+.kit{width:190px;height:170px;margin:0 auto;animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-7px)}}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.earL,.earR{transform-box:fill-box;transform-origin:bottom center;animation:twitch 5s infinite}
+.earR{animation-delay:1.7s}
+@keyframes twitch{0%,90%,100%{transform:rotate(0)}93%{transform:rotate(-9deg)}96%{transform:rotate(6deg)}}
+.tail{transform-box:fill-box;transform-origin:left center;animation:wag 1.8s ease-in-out infinite}
+@keyframes wag{50%{transform:rotate(14deg)}}
+.btns{display:flex;flex-direction:row;justify-content:center;align-items:center;gap:10px;min-height:110px}
+.bub{position:absolute;top:16px;right:12px;background:#fff;border:1.5px solid #fecdd3;color:var(--deep);font-weight:700;font-size:.8rem;padding:7px 12px;border-radius:14px 14px 14px 2px;box-shadow:0 6px 16px rgba(225,29,72,.15);opacity:0;transform:scale(.6);transition:all .3s cubic-bezier(.34,1.56,.64,1);max-width:150px;z-index:3}
+.bub.show{opacity:1;transform:scale(1)}
+button{font-family:inherit;cursor:pointer;border:0;font-weight:700}
+#yes{background:linear-gradient(135deg,#FB7185,#E11D48);color:#fff;font-size:.92rem;padding:13px 14px;flex:1 1 0;max-width:190px;border-radius:999px;transition:transform .35s cubic-bezier(.34,1.56,.64,1);animation:glow 2s infinite;transform-origin:center}
+@keyframes glow{0%,100%{box-shadow:0 6px 18px rgba(225,29,72,.35)}50%{box-shadow:0 6px 34px rgba(225,29,72,.7)}}
+#no{background:#fff;color:#6b7280;border:1.5px solid #e5e7eb;font-size:.85rem;padding:12px 14px;flex:1 1 0;max-width:190px;border-radius:999px;transition:left .45s cubic-bezier(.34,1.56,.64,1),top .45s cubic-bezier(.34,1.56,.64,1);z-index:50}
+#no.run{position:fixed}
+.letter{max-width:560px;background:linear-gradient(#fffdf7,#fff7e6);border:1.5px solid #ecd9a8;padding:30px 24px 28px;text-align:left;position:relative;border-radius:10px;box-shadow:0 20px 60px -15px rgba(160,120,40,.3);animation:unfold .9s cubic-bezier(.2,.8,.2,1);transform-origin:top}
+@keyframes unfold{from{transform:scaleY(.1);opacity:0}}
+.letter::before{content:"";position:absolute;inset:8px;border:1px dashed #e6cf94;border-radius:6px;pointer-events:none}
+.letter h2{font-size:1.5rem;text-align:center;margin:4px 0 14px;line-height:1.3}
+.orn{text-align:center;color:var(--gold);letter-spacing:.6em;font-size:.9rem;margin:6px 0}
+.msg{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:1.08rem;line-height:1.75;border-left:3px solid var(--rose);padding:2px 0 2px 16px;margin:14px 4px}
+.msg p{margin:0 0 14px}
+.sealwrap{position:relative;text-align:center;margin-top:18px;min-height:110px}
+#seal{background:linear-gradient(135deg,#d4af5a,#b8892b);color:#fff;padding:13px 22px;border-radius:999px;font-size:1rem;box-shadow:0 6px 18px rgba(184,137,43,.4);transition:transform .2s}
+#seal:hover{transform:scale(1.05)}
+#stamp{display:none;border:4px double var(--deep);color:var(--deep);font-weight:700;font-size:1.05rem;letter-spacing:.06em;padding:14px 18px;border-radius:12px;transform:rotate(-7deg);background:rgba(255,255,255,.6);margin:6px auto 0;width:fit-content;max-width:100%}
+#stamp.show{display:block;animation:stampin .6s cubic-bezier(.3,1.8,.5,1)}
+@keyframes stampin{from{transform:scale(3) rotate(-25deg);opacity:0}}
+#file{position:relative;z-index:2;width:100%;max-width:600px;background:linear-gradient(#fffdf7,#fbf0d6);border:1.5px solid #e2c98a;border-radius:10px;padding:34px 26px 30px;box-shadow:0 20px 60px -15px rgba(160,120,40,.35);display:none;transform-origin:top}
+#file.show{display:block;animation:slidedown .9s cubic-bezier(.2,.8,.2,1)}
+@keyframes slidedown{from{opacity:0;transform:translateY(-40px) scaleY(.6)}}
+#file::before{content:"";position:absolute;inset:8px;border:1px double #d9bd78;border-radius:6px;pointer-events:none}
+#file h2{text-align:center;font-size:1.45rem;margin:2px 0 4px}
+#file .meta{font-size:.92rem;line-height:1.6;margin:16px 0;padding:12px 14px;background:rgba(201,162,75,.1);border-radius:8px}
+#file .meta div{margin:3px 0}
+#file .body{font-family:'Playfair Display',Georgia,serif;font-size:1.02rem;line-height:1.8}
+#file .body p{margin:0 0 14px}
+#file .sig{margin-top:20px;font-family:'Playfair Display',Georgia,serif}
+#acc{display:block;margin:26px auto 0;background:linear-gradient(135deg,#FB7185,#E11D48);color:#fff;font-size:1.05rem;padding:14px 28px;border-radius:999px;animation:glow 2s infinite;transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+#acc:hover{transform:scale(1.07)}
+#thanks h1{font-size:1.7rem}
+#thanks p{font-family:'Playfair Display',Georgia,serif;font-style:italic;line-height:1.7;margin:0 0 12px}
+#snd{position:fixed;top:calc(env(safe-area-inset-top,0px) + 12px);right:12px;z-index:60;background:rgba(255,255,255,.9);border:1.5px solid #fecdd3;border-radius:999px;padding:8px 14px;font-size:.85rem;color:var(--deep)}
+.bit{position:fixed;pointer-events:none;z-index:100;animation:burst 1.8s ease-out forwards}
+@keyframes burst{to{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+.hide{display:none!important}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important}}
+</style>
+</head>
+<body>
+<button id="snd" aria-label="Toggle sound">🔇 Chimes off</button>
+
+<main id="s1" class="card">
+  <svg class="kit" viewBox="0 0 200 180" aria-label="A pleading kitten holding an I'm Sorry sign">
+    <ellipse cx="100" cy="172" rx="55" ry="6" fill="#f3d4da"/>
+    <path class="tail" d="M150 140 q38 -8 30 -45" stroke="#f4b183" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <ellipse cx="100" cy="132" rx="48" ry="38" fill="#fbc79a"/>
+    <g class="earL"><path d="M52 62 L50 22 L82 46Z" fill="#fbc79a"/><path d="M57 54 L57 33 L72 47Z" fill="#fda4af"/></g>
+    <g class="earR"><path d="M148 62 L150 22 L118 46Z" fill="#fbc79a"/><path d="M143 54 L143 33 L128 47Z" fill="#fda4af"/></g>
+    <ellipse cx="100" cy="76" rx="54" ry="44" fill="#fdd5ae"/>
+    <path d="M90 36 q4 14 0 18 M100 34 v18 M110 36 q-4 14 0 18" stroke="#f4a46b" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <g class="eye"><ellipse cx="78" cy="78" rx="12" ry="14" fill="#1F2937"/><circle cx="82" cy="72" r="5" fill="#fff"/><circle cx="74" cy="84" r="2.5" fill="#fff"/></g>
+    <g class="eye"><ellipse cx="122" cy="78" rx="12" ry="14" fill="#1F2937"/><circle cx="126" cy="72" r="5" fill="#fff"/><circle cx="118" cy="84" r="2.5" fill="#fff"/></g>
+    <path d="M62 62 q12 -8 24 -2 M138 62 q-12 -8 -24 -2" stroke="#b45309" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="62" cy="96" rx="9" ry="5" fill="#fda4af" opacity=".7"/><ellipse cx="138" cy="96" rx="9" ry="5" fill="#fda4af" opacity=".7"/>
+    <path d="M95 92 h10 l-5 6z" fill="#fb7185"/>
+    <path d="M100 98 q-6 9 -13 3 M100 98 q6 9 13 3" stroke="#92400e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M40 90 h-22 M42 98 l-20 6 M160 90 h22 M158 98 l20 6" stroke="#d6a27a" stroke-width="2" stroke-linecap="round"/>
+    <rect x="58" y="116" width="84" height="44" rx="6" fill="#fff" stroke="#fb7185" stroke-width="3"/>
+    <text x="100" y="135" text-anchor="middle" font-family="Quicksand,sans-serif" font-weight="700" font-size="13" fill="#E11D48">I’m Sorry</text>
+    <text x="100" y="151" text-anchor="middle" font-size="12">🥺❤️</text>
+    <ellipse cx="62" cy="150" rx="11" ry="9" fill="#fdd5ae"/><ellipse cx="138" cy="150" rx="11" ry="9" fill="#fdd5ae"/>
+  </svg>
+  <div id="bub" class="bub" aria-live="polite"></div>
+  <h1>A Tiny Apology for Miss. Divya ❤️</h1>
+  <p class="sub">I messed up, and this little kitten won’t leave until you hear me out...</p>
+  <div class="btns" id="btns">
+    <button id="yes">Yes, I do accept the apology card</button>
+    <button id="no">I do not accept the apology card</button>
+  </div>
+</main>
+
+<main id="s2" class="card letter hide">
+  <svg class="kit" style="width:150px;height:135px" viewBox="0 0 200 180" aria-label="A happy celebrating kitten">
+    <path class="tail" d="M150 140 q38 -8 30 -45" stroke="#f4b183" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <ellipse cx="100" cy="132" rx="48" ry="38" fill="#fbc79a"/>
+    <g class="earL"><path d="M52 62 L50 22 L82 46Z" fill="#fbc79a"/><path d="M57 54 L57 33 L72 47Z" fill="#fda4af"/></g>
+    <g class="earR"><path d="M148 62 L150 22 L118 46Z" fill="#fbc79a"/><path d="M143 54 L143 33 L128 47Z" fill="#fda4af"/></g>
+    <ellipse cx="100" cy="76" rx="54" ry="44" fill="#fdd5ae"/>
+    <path d="M90 36 q4 14 0 18 M100 34 v18 M110 36 q-4 14 0 18" stroke="#f4a46b" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M66 80 q12 -18 24 0 M110 80 q12 -18 24 0" stroke="#1F2937" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="62" cy="96" rx="10" ry="6" fill="#fda4af" opacity=".8"/><ellipse cx="138" cy="96" rx="10" ry="6" fill="#fda4af" opacity=".8"/>
+    <path d="M95 92 h10 l-5 6z" fill="#fb7185"/>
+    <path d="M86 100 q14 22 28 0z" fill="#be123c" stroke="#92400e" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M40 90 h-22 M42 98 l-20 6 M160 90 h22 M158 98 l20 6" stroke="#d6a27a" stroke-width="2" stroke-linecap="round"/>
+    <g fill="#fdd5ae"><ellipse cx="46" cy="112" rx="11" ry="9"/><ellipse cx="154" cy="112" rx="11" ry="9"/></g>
+    <text x="22" y="40" font-size="20">✨</text><text x="160" y="36" font-size="20">🎉</text><text x="92" y="20" font-size="18">❤️</text>
+  </svg>
+  <div class="orn">❦ ✿ ❦</div>
+  <h2>Thank You for Forgiving Me, Miss. Divya ✨</h2>
+  <div class="msg">
+    <p>“I know that you are going through a lot of things in a similar time and also I am interrupting you with so many unwanted unnecessary stuffs which you don’t like and get irritated unfortunately.</p>
+    <p>You know I never wanted to hurt you and I wanted to make you distracted, but I just don’t know I made it worse.</p>
+    <p>So please do accept my sorry and don’t ignore me and blackmail me in the further coming days. 🤭❤️”</p>
+  </div>
+  <div class="orn">📖 ✿ 🖋️</div>
+  <div class="sealwrap">
+    <button id="seal">Tap to Seal Peace Treaty 🤝</button>
+    <div id="stamp"><div style="font-size:.7rem;opacity:.8">OFFICIAL TRUCE &amp; PEACE TREATY</div>APPROVED BY MISS. DIVYA ❤️</div>
+  </div>
+</main>
+
+<section id="file" aria-label="Official Case File and Formal Petition">
+  <div class="orn">❦ 📜 ❦</div>
+  <h2>Official Case File &amp; Formal Petition</h2>
+  <div class="orn">✿ ✿ ✿</div>
+  <div class="meta">
+    <div><b>From:</b> Leo Ignatius A.<br>Chief Officer of Unnecessary Interruptions &amp; Distractions<br>Bengaluru, Karnataka</div>
+    <div><b>Date:</b> December 1, 2026</div>
+    <div><b>To:</b> Miss. Divya<br>Department of English &amp; Supreme Judge of My Fate</div>
+    <div><b>Subject:</b> Formal Petition for Forgiveness, Ceasefire, and Protection Against Future Blackmail</div>
+  </div>
+  <div class="body">
+    <p>Respected Miss. Divya,</p>
+    <p>With utmost humility, trembling hands, and full grammatical awareness (please don’t grade this with a red pen), I am writing to formally apologize for my recent offenses against your peace of mind.</p>
+    <p>I am fully aware that you are currently navigating a lot of things at the exact same time, and instead of being a quiet, model human being, I decided to interrupt your peaceful existence with an overwhelming supply of unwanted, unnecessary things that you clearly disliked and—quite understandably—got irritated by.</p>
+    <p>Please allow me to enter my official defense into the record: <b>you know I never wanted to hurt you.</b> My grand, poorly executed strategy was simply to keep you distracted from stress. Unfortunately, my calculations were terrible, my execution was worse, and I ended up becoming the very stress I was trying to distract you from. In short: task failed successfully.</p>
+    <p>Therefore, I humbly request that you grant me an official pardon, close this case permanently, and—most importantly—refrain from ignoring me or blackmailing me with this incident in the coming days. I promise to keep my unnecessary nonsense at a strict minimum (or at least check your mood barometer before deploying it).</p>
+    <p>Thanking you in anticipation of your mercy, patience, and continued tolerance of my existence.</p>
+    <div class="sig">Yours sincerely (and desperately),<br><b style="font-size:1.2rem">Leo Ignatius A.</b><br><i>Currently awaiting your verdict</i> 🤭❤️</div>
+  </div>
+  <button id="acc">Accepted Apology ❤️</button>
+</section>
+
+<main id="thanks" class="card hide">
+  <div id="tk"></div>
+  <div class="orn">❦ ✿ ❦</div>
+  <h1>Thank You for Accepting 💖</h1>
+  <p>Miss. Divya, thank you for accepting my apology.</p>
+  <p>The case is officially closed, the truce is in effect, and the kitten can finally stop crying. 😺</p>
+  <p>I’ll keep my unnecessary nonsense to a strict minimum. Promise! 🤭❤️</p>
+</main>
+
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  var yes=$('yes'),no=$('no'),s1=$('s1'),s2=$('s2'),snd=$('snd');
+  // floating background hearts
+  var sym=['❤','💗','✨','🌸','💖','🌷'];
+  for(var i=0;i<16;i++){var f=document.createElement('div');f.className='fl';f.textContent=sym[i%sym.length];
+    f.style.left=Math.random()*100+'vw';f.style.fontSize=(14+Math.random()*20)+'px';
+    f.style.animationDuration=(10+Math.random()*12)+'s';f.style.animationDelay=(-Math.random()*20)+'s';document.body.appendChild(f);}
+  // sound (Web Audio)
+  var on=false,ctx=null;
+  function chime(notes){
+    if(!on)return;
+    try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();
+      notes.forEach(function(n,k){var o=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime+k*.12;
+        o.type='sine';o.frequency.value=n;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.18,t+.02);
+        g.gain.exponentialRampToValueAtTime(.001,t+.7);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+.75);});}catch(e){}
+  }
+  snd.onclick=function(){on=!on;snd.textContent=on?'🔔 Chimes on':'🔇 Chimes off';if(on){try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();ctx.resume();}catch(e){}chime([880,1175])}};
+  // confetti
+  function burst(n,cx,cy){
+    var em=['❤️','💖','🌸','🌷','✨','💗','🌺'];
+    for(var i=0;i<n;i++){var b=document.createElement('div');b.className='bit';b.textContent=em[i%em.length];
+      var a=Math.random()*6.283,d=120+Math.random()*320;
+      b.style.left=cx+'px';b.style.top=cy+'px';b.style.fontSize=(16+Math.random()*18)+'px';
+      b.style.setProperty('--x',Math.cos(a)*d+'px');b.style.setProperty('--y',(Math.sin(a)*d+160)+'px');
+      b.style.setProperty('--r',(Math.random()*720-360)+'deg');document.body.appendChild(b);
+      setTimeout(function(el){el.remove()},1900,b);}
+  }
+  // runaway button
+  var labels=['Nope, try again! 🤭','Too slow, Miss. Divya! 🐾','Catch me if you can! 🥺','Nice try! 😼','Zoom zoom! 💨','My kitten is crying 😿'];
+  var count=0,bub=$('bub'),bt=null;
+  function dodge(e){
+    if(e){e.preventDefault();e.stopPropagation();}
+    count++;
+    bub.textContent=labels[(count-1)%labels.length];bub.classList.add('show');clearTimeout(bt);bt=setTimeout(function(){bub.classList.remove('show')},2200);
+    yes.style.transform='scale('+Math.min(1+count*.08,1.7)+')';
+    if(!no.classList.contains('run')){var r0=no.getBoundingClientRect();no.style.width=r0.width+'px';no.style.left=r0.left+'px';no.style.top=r0.top+'px';no.classList.add('run');document.body.appendChild(no);void no.offsetWidth;}
+    var m=10,vw=document.documentElement.clientWidth,vh=window.innerHeight;
+    var w=no.offsetWidth,h=no.offsetHeight;
+    var maxX=Math.max(m,vw-w-m),maxY=Math.max(m,vh-h-m);
+    var x,y,tries=0,cur=no.getBoundingClientRect();
+    do{x=m+Math.random()*(maxX-m);y=m+Math.random()*(maxY-m);tries++;}
+    while(tries<12&&Math.hypot(x-cur.left,y-cur.top)<90);
+    no.style.left=Math.round(Math.min(x,maxX))+'px';no.style.top=Math.round(Math.min(y,maxY))+'px';
+    chime([523+count*20]);
+    // after the label changes width, re-clamp
+    setTimeout(function(){var r=no.getBoundingClientRect();
+      if(r.right>vw-m)no.style.left=Math.max(m,vw-r.width-m)+'px';
+      if(r.bottom>vh-m)no.style.top=Math.max(m,vh-r.height-m)+'px';},60);
+  }
+  ['mouseenter','touchstart','click','pointerdown'].forEach(function(ev){no.addEventListener(ev,dodge,{passive:false});});
+  window.addEventListener('resize',function(){if(no.classList.contains('run')){var r=no.getBoundingClientRect(),vw=document.documentElement.clientWidth;
+    no.style.left=Math.max(10,Math.min(r.left,vw-r.width-10))+'px';no.style.top=Math.max(10,Math.min(r.top,window.innerHeight-r.height-10))+'px';}});
+  // yes
+  yes.onclick=function(){
+    var r=yes.getBoundingClientRect();
+    burst(46,r.left+r.width/2,r.top+r.height/2);
+    chime([659,784,988,1319]);
+    no.classList.add('hide');
+    s1.style.transition='transform .5s,opacity .5s';s1.style.transform='scale(.85)';s1.style.opacity='0';
+    setTimeout(function(){s1.classList.add('hide');s2.classList.remove('hide');window.scrollTo(0,0);
+      burst(30,window.innerWidth/2,window.innerHeight/3);},500);
+  };
+  // seal
+  $('seal').onclick=function(){
+    var st=$('stamp');st.classList.add('show');this.textContent='Treaty Sealed 🕊️';
+    var r=st.getBoundingClientRect();burst(34,r.left+r.width/2,r.top+r.height/2);
+    var was=on;on=true;chime([523,659,784,1047,1319]);on=was;try{ctx&&ctx.resume();}catch(e){}
+    var fl=$('file');
+    if(!fl.classList.contains('show')){setTimeout(function(){fl.classList.add('show');
+      setTimeout(function(){fl.scrollIntoView({behavior:'smooth',block:'start'});},250);},900);}
+  };
+  $('acc').onclick=function(){
+    var was=on;on=true;chime([659,784,988,1319,1568]);on=was;
+    $('file').classList.remove('show');s2.classList.add('hide');
+    var tk=$('tk');if(!tk.firstChild){var k=s2.querySelector('svg').cloneNode(true);tk.appendChild(k);}
+    $('thanks').classList.remove('hide');window.scrollTo(0,0);
+    burst(50,window.innerWidth/2,window.innerHeight/3);
+    setTimeout(function(){burst(30,window.innerWidth/2,window.innerHeight/2);},500);
+  };
+})();
+</script>
+</body>
+</html>
